@@ -2,7 +2,7 @@
 
 **Live Site:** https://pranav-shinde-portfolio.vercel.app
 
-Personal developer portfolio for **Pranav Shinde**, a Java Full Stack Developer based in Pune, India.
+Personal developer portfolio of **Pranav Shinde**, a Java Full Stack Developer based in Pune, India.
 
 ## About Me
 
