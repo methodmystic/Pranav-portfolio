@@ -143,19 +143,23 @@ drawContributionGraph(
   0
 );
 
-const contributionsUrl =
-  CONFIG.contributions ||
+const fallbackApiUrl =
   "https://github-contributions-api.jogruber.de/v4/methodmystic?y=last";
 
-fetchJSON(contributionsUrl)
-  .then((data) => {
+function loadContributions(url) {
+  return fetchJSON(url).then((data) => {
     const levels = data.contributions.map((day) => day.level);
     const totalText = data.total.lastYear + " contributions in the last year";
     const firstDayOffset = new Date(data.contributions[0].date).getUTCDay();
     drawContributionGraph(levels, totalText, firstDayOffset);
-  })
-  .catch(() => {
   });
+}
+
+loadContributions(CONFIG.contributions || fallbackApiUrl).catch(() => {
+  if (CONFIG.contributions) {
+    loadContributions(fallbackApiUrl).catch(() => {});
+  }
+});
 
 if (CONFIG.spotify) {
   fetchJSON(CONFIG.spotify)
