@@ -1,0 +1,4 @@
+data/
+target/
+.vercel/
+.env

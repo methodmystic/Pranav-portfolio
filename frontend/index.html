@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Pranav Shinde | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,400;0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="wrap">
+    <a href="#home">Home</a>
+    <a href="#projects">Projects</a>
+    <a href="#blogs">Blogs</a>
+    <button id="find">Search</button>
+    <button id="mode" aria-label="Switch theme">◐</button>
+  </nav>
+
+  <main class="wrap">
+    <div id="v-home">
+      <section>
+        <div class="head">
+          <div class="avatar">
+            PS
+            <img src="images/avatar.jpg" alt="Pranav Shinde">
+          </div>
+          <div>
+            <h1>Pranav Shinde</h1>
+            <div class="mute">Java Full Stack Developer</div>
+          </div>
+        </div>
+
+        <div class="facts">
+          <div>
+            <small>Location</small>
+            Pune, India (IST, UTC+5:30)
+          </div>
+          <div>
+            <small>College</small>
+            D Y Patil College of Engineering, Akurdi
+          </div>
+        </div>
+
+        <p>
+          I build to learn. Every project starts with a part I don’t know yet:
+          <b>Spring Boot</b> and <b>JPA</b> for backends, <b>React</b> for the frontend,
+          <b>Docker</b> to ship it. I’m passionate about building cool things with code,
+          and curious about geopolitics and how technology shapes global systems.
+        </p>
+
+        <p class="social">
+          <a href="https://github.com/methodmystic" target="_blank" rel="noopener" aria-label="GitHub" data-i="GitHub"></a>
+          <a href="https://x.com/methodmystic" target="_blank" rel="noopener" aria-label="X" data-i="X"></a>
+          <a href="https://linkedin.com/in/pranav-shinde-methodmystic" target="_blank" rel="noopener" aria-label="LinkedIn" data-i="in"></a>
+        </p>
+      </section>
+
+      <p class="mute" id="spotify" style="margin-top: 14px">Spotify not connected yet.</p>
+
+      <section>
+        <h2>GitHub contributions</h2>
+        <div id="graph"></div>
+        <p class="mute" id="total">The graph loads once this site is hosted online.</p>
+      </section>
+
+      <section>
+        <h2>Tech stack</h2>
+        <div id="stack" class="chips logos"></div>
+      </section>
+
+      <section>
+        <h2>Featured projects</h2>
+        <div class="grid" id="featured"></div>
+      </section>
+
+      <section>
+        <h2>Education</h2>
+        <div class="time">
+          <div class="it">
+            <div class="row">
+              <h3>B.Tech, Computer Science and Engineering</h3>
+              <span class="mute">2024 – 2028 · Third year</span>
+            </div>
+            <p class="mute">D Y Patil College of Engineering, Akurdi, Pune</p>
+            <p class="mute">CGPA: 8.0</p>
+          </div>
+
+          <div class="it">
+            <div class="row">
+              <h3>12th (HSC)</h3>
+              <span class="mute">2024</span>
+            </div>
+            <p class="mute">SB Jr College</p>
+            <p class="mute">81.50%</p>
+          </div>
+
+          <div class="it">
+            <div class="row">
+              <h3>10th (SSC)</h3>
+              <span class="mute">2022</span>
+            </div>
+            <p class="mute">Chatrapati Shivaji High School</p>
+            <p class="mute">93.50%</p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Let’s work together</h2>
+        <div class="grid">
+          <a class="card body" href="https://linkedin.com/in/pranav-shinde-methodmystic" target="_blank" rel="noopener">
+            <h3>Connect on LinkedIn</h3>
+            <p>For internships, collaborations and hackathon teams.</p>
+          </a>
+
+          <form id="form" class="card body">
+            <h3>Send a message</h3>
+            <input name="name" placeholder="Full name" aria-label="Full name" required>
+            <input name="email" type="email" placeholder="Email address" aria-label="Email address" required>
+            <textarea name="message" rows="4" placeholder="Your message" aria-label="Your message" required></textarea>
+            <button>Send message</button>
+            <p class="mute" id="status" role="status"></p>
+          </form>
+        </div>
+      </section>
+
+      <section class="card body">
+        <b>“That which does not kill me, makes me stronger.”</b>
+        <p>Friedrich Nietzsche, Twilight of the Idols</p>
+      </section>
+    </div>
+
+    <div id="v-projects" hidden>
+      <section>
+        <h1>Projects</h1>
+        <p class="mute">Things I’ve built while learning, from marketplaces to AI tools.</p>
+      </section>
+      <section class="list" id="all"></section>
+    </div>
+
+    <div id="v-blogs" hidden>
+      <div class="center">
+        <h1>Writing &amp; thoughts</h1>
+        <p class="mute">Notes on Java, web development and what I’m learning.</p>
+        <p><b>Coming soon</b></p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="wrap">
+    Designed and developed by Pranav Shinde<br>
+    © 2026<br>
+    <span id="visits">Visitor count not connected yet.</span>
+  </footer>
+
+  <dialog id="box">
+    <input id="q" placeholder="Search projects and pages" aria-label="Search">
+    <div id="hits"></div>
+  </dialog>
+
+  <script src="icons.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
